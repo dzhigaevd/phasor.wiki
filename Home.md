@@ -1,0 +1,5 @@
+# Welcome to the phasor package wiki!
+
+This MATLAB package contains two parts for now.
+* Phasor: class definition for 3D phase retrieval of BCDI data
+* PostPhasor: class definition for post processing the reconstructed data
