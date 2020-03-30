@@ -1,1 +1,1 @@
-# Here goes PostPhasor class definition
+# Here goes the description of PostPhasor class
