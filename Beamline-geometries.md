@@ -3,4 +3,4 @@
 * Argonne National Laboratory, APS, 34 ID-C
 
 
-![ImageDescription](/img/motors_34IDC.jpg)
+![ImageDescription](https://github.com/DzhigaevD/phasor/blob/master/img/motors_34IDC.jpg)
