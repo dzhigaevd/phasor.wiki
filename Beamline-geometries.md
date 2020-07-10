@@ -7,4 +7,4 @@
 ![ImageDescription](https://github.com/DzhigaevD/phasor/blob/master/img/motors_P10.png)
 
 * MAXIV, NanoMAX
-![ImageDescription](https://github.com/DzhigaevD/phasor/blob/master/img/motors_NanoMAX.png)
+![ImageDescription](https://github.com/DzhigaevD/phasor/blob/master/img/motor_NanoMAX.png)
